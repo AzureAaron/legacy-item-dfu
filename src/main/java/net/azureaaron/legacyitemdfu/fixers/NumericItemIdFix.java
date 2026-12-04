@@ -371,6 +371,26 @@ public class NumericItemIdFix extends DataFix {
 		map.put(2266, "minecraft:record_11");
 		map.put(2267, "minecraft:record_wait");
 
+		// Custom Hypixel Numeric IDs
+		map.put(501, "minecraft:copper_sword");
+		map.put(502, "minecraft:copper_shovel");
+		map.put(503, "minecraft:copper_pickaxe");
+		map.put(504, "minecraft:copper_axe");
+		map.put(505, "minecraft:copper_hoe");
+		map.put(506, "minecraft:copper_helmet");
+		map.put(507, "minecraft:copper_chestplate");
+		map.put(508, "minecraft:copper_leggings");
+		map.put(509, "minecraft:copper_boots");
+		map.put(510, "minecraft:netherite_sword");
+		map.put(511, "minecraft:netherite_shovel");
+		map.put(512, "minecraft:netherite_pickaxe");
+		map.put(513, "minecraft:netherite_axe");
+		map.put(514, "minecraft:netherite_hoe");
+		map.put(515, "minecraft:netherite_helmet");
+		map.put(516, "minecraft:netherite_chestplate");
+		map.put(517, "minecraft:netherite_leggings");
+		map.put(518, "minecraft:netherite_boots");
+
 		map.defaultReturnValue("minecraft:air");
 	});
 

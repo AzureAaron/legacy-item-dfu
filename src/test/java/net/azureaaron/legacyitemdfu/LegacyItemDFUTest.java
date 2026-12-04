@@ -15,6 +15,17 @@ public class LegacyItemDFUTest {
 	}
 
 	@Test
+	void testCopperSwordNumericIdFix() {
+		JsonElement expected = JsonParser.parseString("{\"id\":\"minecraft:copper_sword\",\"count\":1}");
+
+		JsonElement copperSword = JsonParser.parseString("{\"id\":501,\"Damage\":0,\"Count\":1}");
+		Dynamic<JsonElement> fixed = fixStack(copperSword);
+
+		System.out.println("Copper Sword Fixed: " + fixed.getValue());
+		Assertions.assertEquals(expected, fixed.getValue());
+	}
+
+	@Test
 	void testSpawnEggItemIdFix() {
 		JsonElement expected = JsonParser.parseString("{\"id\":\"minecraft:polar_bear_spawn_egg\",\"count\":1}");
 
