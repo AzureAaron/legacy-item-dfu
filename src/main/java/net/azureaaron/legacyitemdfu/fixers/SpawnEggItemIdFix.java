@@ -55,6 +55,7 @@ public class SpawnEggItemIdFix extends DataFix {
 		map.put((short) 94, "minecraft:squid_spawn_egg");
 		map.put((short) 95, "minecraft:wolf_spawn_egg");
 		map.put((short) 96, "minecraft:mooshroom_spawn_egg");
+		map.put((short) 97, "minecraft:snow_golem_spawn_egg");
 		map.put((short) 98, "minecraft:ocelot_spawn_egg");
 		map.put((short) 100, "minecraft:horse_spawn_egg");
 		map.put((short) 101, "minecraft:rabbit_spawn_egg");
